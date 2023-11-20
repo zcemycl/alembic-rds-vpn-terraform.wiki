@@ -12,3 +12,12 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://aws.amazon.com/blogs/database/accelerate-hnsw-indexing-and-searching-with-pgvector-on-amazon-rds-for-postgresql/
 - https://code.dblock.org/2023/06/16/getting-started-with-vector-dbs-in-python.html
 - https://neon.tech/blog/understanding-vector-search-and-hnsw-index-with-pgvector
+
+### More Auths
+- https://testdriven.io/blog/fastapi-jwt-auth/
+- https://stackoverflow.com/questions/60538047/jwt-private-public-key-confusion
+- https://python-jose.readthedocs.io/en/latest/jwk/
+- https://portswigger.net/web-security/jwt#jwt-format
+- https://github.com/navikt/mock-oauth2-server
+- https://openid.net/specs/openid-connect-discovery-1_0.html
+- 
