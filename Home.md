@@ -24,5 +24,5 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/
 
 ### Salt and Hashed Password
-- https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs.
+- https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs
 - https://stackoverflow.com/questions/1054022/best-way-to-store-password-in-database
