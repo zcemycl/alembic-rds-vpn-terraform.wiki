@@ -13,6 +13,10 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://code.dblock.org/2023/06/16/getting-started-with-vector-dbs-in-python.html
 - https://neon.tech/blog/understanding-vector-search-and-hnsw-index-with-pgvector
 
+### Arrays <> or contains
+- https://popsql.com/learn-sql/postgresql/how-to-compare-arrays-in-postgresql
+- https://docs.sqlalchemy.org/en/20/dialects/postgresql.html#sqlalchemy.dialects.postgresql.ARRAY.Comparator.contained_by
+
 ### More Auths
 - https://testdriven.io/blog/fastapi-jwt-auth/
 - https://stackoverflow.com/questions/60538047/jwt-private-public-key-confusion
