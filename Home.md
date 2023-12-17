@@ -26,6 +26,8 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://openid.net/specs/openid-connect-discovery-1_0.html
 - https://dev.to/spaceofmiah/implementing-authorization-in-fastapi-a-step-by-step-guide-for-securing-your-web-applications-3b1l
 - https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/
+- https://docs.aws.amazon.com/cognito/latest/developerguide/federation-endpoints.html
+- https://pazel.dev/teach-me-pkce-proof-key-for-code-exchange-in-5-minutes
 
 ### OAuth
 - https://www.youtube.com/watch?v=996OiexHze0
