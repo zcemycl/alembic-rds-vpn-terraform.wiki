@@ -29,6 +29,10 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://docs.aws.amazon.com/cognito/latest/developerguide/federation-endpoints.html
 - https://pazel.dev/teach-me-pkce-proof-key-for-code-exchange-in-5-minutes
 
+### Fastapi techniques
+- https://stackoverflow.com/questions/70051619/pass-on-value-from-dependencies-in-include-router-to-routes-fastapi
+- https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/
+
 ### OAuth
 - https://www.youtube.com/watch?v=996OiexHze0
 
