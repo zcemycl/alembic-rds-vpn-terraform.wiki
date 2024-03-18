@@ -35,6 +35,8 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 
 ### OAuth
 - https://www.youtube.com/watch?v=996OiexHze0
+- https://medium.com/@vivekpemawat/enabling-googleauth-for-fast-api-1c39415075ea
+- https://medium.com/workpeer/microsoft-oauth-2-0-graph-api-using-python-28a7a099dd2a
 
 ### Salt and Hashed Password
 - https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs
