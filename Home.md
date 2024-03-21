@@ -41,6 +41,10 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 ### Data engineering?
 - https://api.openalex.org/works?filter=publication_date:2020-01-01&sort=publication_date:desc&per-page=100&cursor=*
 - https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=oai_dc&from=2023-10-01&until=2023-10-02
+- https://docs.openalex.org/api-entities/works/filter-works
+- https://docs.dagster.io/concepts/resources
+- https://dagster.io/blog/duckdb-data-lake
+- https://docs.dagster.io/_apidocs/libraries/dagster-aws
 
 ### Salt and Hashed Password
 - https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs
