@@ -38,6 +38,10 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://medium.com/@vivekpemawat/enabling-googleauth-for-fast-api-1c39415075ea
 - https://medium.com/workpeer/microsoft-oauth-2-0-graph-api-using-python-28a7a099dd2a
 
+### Data engineering?
+- https://api.openalex.org/works?filter=publication_date:2020-01-01&sort=publication_date:desc&per-page=100&cursor=*
+- https://export.arxiv.org/oai2?verb=ListRecords&metadataPrefix=oai_dc&from=2023-10-01&until=2023-10-02
+
 ### Salt and Hashed Password
 - https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs
 - https://stackoverflow.com/questions/1054022/best-way-to-store-password-in-database
