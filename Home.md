@@ -45,6 +45,7 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://docs.dagster.io/concepts/resources
 - https://dagster.io/blog/duckdb-data-lake
 - https://docs.dagster.io/_apidocs/libraries/dagster-aws
+- https://docs.openalex.org/how-to-use-the-api/get-lists-of-entities/paging
 
 ### Salt and Hashed Password
 - https://security.stackexchange.com/questions/17421/how-to-store-salt#:~:text=The%20salt%20can%20and%20should,of%20password%2Dhash%2Dpairs
