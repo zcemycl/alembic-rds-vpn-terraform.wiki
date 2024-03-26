@@ -28,6 +28,7 @@ Welcome to the alembic-rds-vpn-terraform wiki!
 - https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/
 - https://docs.aws.amazon.com/cognito/latest/developerguide/federation-endpoints.html
 - https://pazel.dev/teach-me-pkce-proof-key-for-code-exchange-in-5-minutes
+- https://stackoverflow.com/questions/40302349/how-to-verify-jwt-from-aws-cognito-in-the-api-backend (for javascript)
 
 ### Fastapi techniques
 - https://stackoverflow.com/questions/70051619/pass-on-value-from-dependencies-in-include-router-to-routes-fastapi
